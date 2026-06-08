@@ -1,15 +1,15 @@
-# 最近在读的 5 本书
+# Five Books I Keep Returning To
 
-最近的阅读比较杂，有产品、有心理学、有历史，也有小说。我发现不同类型的书会用不同方式训练注意力。
+My recent reading has been mixed: product, psychology, history, and fiction. I like that different kinds of books train different kinds of attention.
 
-## 这段时间的关键词
+## Current themes
 
-- **判断**：如何在信息不完整时做一个还不错的决定。
-- **表达**：如何把复杂观点说到别人愿意听完。
-- **耐心**：如何接受长期事情无法马上得到反馈。
+- **Judgement**: how to make a decent decision when the information is incomplete.
+- **Expression**: how to explain complex ideas without flattening them.
+- **Patience**: how to keep working on things whose feedback cycles are slow.
 
-## 一点记录
+## A small note
 
-产品相关的书让我回到结构，小说让我保留感受力。两者对我都重要。只做结构，很容易变硬；只靠感受，又很难推进事情。
+Product books pull me back into structure. Novels keep my sense of feeling alive. I need both. Structure without sensitivity becomes rigid; sensitivity without structure struggles to move anything forward.
 
-我想成为的产品经理，是能听懂复杂情绪，也能把事情拆成下一步动作的人。
+The kind of product manager I want to be can understand messy human needs and still turn them into the next useful action.

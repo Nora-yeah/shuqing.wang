@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>生活笔记 | shuqing.wang</title>
-    <meta name="description" content="王舒晴的生活笔记，记录城市漫游、阅读、产品之外和长期主义。">
+    <title>Notes | shuqing.wang</title>
+    <meta name="description" content="Shuqing Wang's notes on London, reading, product-adjacent life, and long-term thinking.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -13,16 +13,16 @@
   </head>
   <body data-page="notes">
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="shuqing.wang 首页">shuqing.wang</a>
-      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+      <a class="brand" href="index.html" aria-label="shuqing.wang home">shuqing.wang</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
         <i class="ri-menu-3-line" aria-hidden="true"></i>
       </button>
-      <nav class="site-nav" aria-label="主导航">
-        <a href="index.html#about">简介</a>
-        <a href="index.html#cases">产品案例</a>
-        <a href="index.html#experience">经历</a>
-        <a href="notes.html" aria-current="page">生活笔记</a>
-        <a href="index.html#contact">联系</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#cases">Work</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="notes.html" aria-current="page">Notes</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </header>
 
@@ -30,42 +30,42 @@
       <section class="notes-hero">
         <div>
           <p class="eyebrow">Life Notes</p>
-          <h1>生活笔记</h1>
-          <p>这里不只写产品，也写城市、书、旅行和一些慢慢形成的生活观察。首页展示精选，这里按频道慢慢归档。</p>
+          <h1>Notes</h1>
+          <p>This is a softer corner of the site: a place for London walks, reading notes, product-adjacent observations, and ideas that do not need to become polished case studies.</p>
         </div>
         <aside class="write-entry">
           <i class="ri-markdown-line" aria-hidden="true"></i>
-          <h2>更新入口</h2>
-          <p>以后把新文章放进 <code>content/posts</code>，并在 <code>posts.json</code> 里登记，就会出现在这里。</p>
+          <h2>Writing Workflow</h2>
+          <p>Add new essays to <code>content/posts</code>, then register them in <code>posts.json</code>. The archive updates from Markdown files.</p>
         </aside>
       </section>
 
       <section class="notes-board">
         <div class="notes-sidebar">
-          <h2>频道</h2>
-          <div class="filter-list" id="note-filters" aria-label="筛选笔记频道">
-            <button type="button" class="active" data-filter="全部">全部</button>
-            <button type="button" data-filter="城市漫游">城市漫游</button>
-            <button type="button" data-filter="阅读笔记">阅读笔记</button>
-            <button type="button" data-filter="产品之外">产品之外</button>
-            <button type="button" data-filter="长期主义">长期主义</button>
-            <button type="button" data-filter="旅行碎片">旅行碎片</button>
+          <h2>Channels</h2>
+          <div class="filter-list" id="note-filters" aria-label="Filter notes by channel">
+            <button type="button" class="active" data-filter="All">All</button>
+            <button type="button" data-filter="London Walks">London Walks</button>
+            <button type="button" data-filter="Reading Notes">Reading Notes</button>
+            <button type="button" data-filter="Beyond Product">Beyond Product</button>
+            <button type="button" data-filter="Long Game">Long Game</button>
+            <button type="button" data-filter="Travel Fragments">Travel Fragments</button>
           </div>
         </div>
         <div class="notes-content">
           <div class="section-heading row-heading compact">
             <div>
-              <h2>全部笔记</h2>
-              <p id="notes-count">正在读取内容...</p>
+              <h2>All Notes</h2>
+              <p id="notes-count">Loading notes...</p>
             </div>
             <div class="search-wrap">
               <i class="ri-search-line" aria-hidden="true"></i>
-              <input id="note-search" type="search" placeholder="搜索标题、摘要或频道">
+              <input id="note-search" type="search" placeholder="Search title, summary, or channel">
             </div>
           </div>
           <div class="notes-list" id="notes-list"></div>
           <article class="markdown-reader" id="markdown-reader" hidden>
-            <button class="reader-close" type="button"><i class="ri-close-line" aria-hidden="true"></i>关闭文章</button>
+            <button class="reader-close" type="button"><i class="ri-close-line" aria-hidden="true"></i>Close article</button>
             <div id="reader-content"></div>
           </article>
         </div>
@@ -75,13 +75,13 @@
     <footer class="site-footer" id="contact">
       <div class="footer-brand">
         <a href="index.html">shuqing.wang</a>
-        <p>产品经理 · 持续学习 · 长期主义</p>
-        <span>© 2026 王舒晴. All rights reserved.</span>
+        <p>Product Manager · London-based · Long-term thinker</p>
+        <span>© 2026 Shuqing Wang. All rights reserved.</span>
       </div>
       <address class="footer-contacts">
         <a href="mailto:shuqing.wang@gmail.com">
           <i class="ri-mail-line" aria-hidden="true"></i>
-          <span><strong>邮箱</strong>shuqing.wang@gmail.com</span>
+          <span><strong>Email</strong>shuqing.wang@gmail.com</span>
         </a>
         <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
           <i class="ri-linkedin-fill linkedin" aria-hidden="true"></i>
@@ -93,7 +93,7 @@
         </a>
         <a href="notes.html">
           <i class="ri-book-read-fill redbook" aria-hidden="true"></i>
-          <span><strong>小红书 / 公众号</strong>shuqing.wang</span>
+          <span><strong>Newsletter / Notes</strong>shuqing.wang</span>
         </a>
       </address>
     </footer>

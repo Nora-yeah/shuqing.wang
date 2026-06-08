@@ -1,16 +1,16 @@
-# 旅行碎片：把陌生地方装进口袋
+# Travel Fragments: Small Things I Bring Back
 
-我不是很擅长写攻略。每次旅行回来，留下最多的不是景点清单，而是一些很小的片段。
+I am not very good at writing travel guides. What stays with me after a trip is rarely a list of attractions. It is usually a set of small fragments.
 
-## 片段
+## Fragments
 
-- 早晨还没开门的街角面包店。
-- 车站里看书的人。
-- 博物馆出口处慢慢暗下来的天。
-- 一家店里刚好合适的灯光。
+- A bakery before it opens.
+- Someone reading at a station.
+- The sky outside a museum exit.
+- A restaurant with exactly the right light.
 
-## 为什么记录
+## Why keep them
 
-这些片段没有直接用途，但它们会改变我对世界的感知。很多产品灵感也不是从会议室里来的，而是在生活里看到“人如何选择、等待、靠近、离开”。
+These fragments are not immediately useful, but they change how I notice the world. A lot of product intuition does not come from meeting rooms; it comes from watching how people choose, wait, approach, leave, and return.
 
-旅行对我来说，是把陌生地方短暂装进口袋，再在很久以后慢慢拿出来看。
+Travel, for me, is a way to carry unfamiliar places in my pocket and take them out again much later.

@@ -1,53 +1,53 @@
 {
   "posts": [
     {
-      "slug": "shanghai-walks",
-      "title": "上海的 12 条散步路线",
-      "summary": "在熟悉的城市里，用脚步重新认识一些街区、咖啡馆和傍晚的风景。",
-      "channel": "城市漫游",
-      "tags": ["上海", "散步", "城市观察"],
+      "slug": "london-walks",
+      "title": "12 Slow Walks Through London",
+      "summary": "Notes on neighbourhoods, cafe corners, quiet streets, and the way a city changes when you walk without rushing.",
+      "channel": "London Walks",
+      "tags": ["London", "walking", "city observation"],
       "date": "2026-05-18",
-      "readingTime": "5 分钟",
-      "file": "content/posts/shanghai-walks.md"
+      "readingTime": "5 min read",
+      "file": "content/posts/london-walks.md"
     },
     {
       "slug": "recent-books",
-      "title": "最近在读的 5 本书",
-      "summary": "产品、心理学、历史与小说，这些书把不同的问题打散又重新交给我。",
-      "channel": "阅读笔记",
-      "tags": ["阅读", "书单", "输入"],
+      "title": "Five Books I Keep Returning To",
+      "summary": "Product, psychology, history, and fiction: a small reading list about attention, judgement, and patience.",
+      "channel": "Reading Notes",
+      "tags": ["reading", "books", "input"],
       "date": "2026-05-05",
-      "readingTime": "4 分钟",
+      "readingTime": "4 min read",
       "file": "content/posts/recent-books.md"
     },
     {
-      "slug": "seaside-notes",
-      "title": "海边的傍晚与一些小思考",
-      "summary": "工作之外，留一些时间给自己：观察、记录、感受，也再往前走。",
-      "channel": "产品之外",
-      "tags": ["生活", "观察", "休息"],
+      "slug": "quiet-evening",
+      "title": "A Quiet Evening by the Water",
+      "summary": "A short reflection on stepping away from execution mode and making room for observation.",
+      "channel": "Beyond Product",
+      "tags": ["life", "reflection", "rest"],
       "date": "2026-04-20",
-      "readingTime": "3 分钟",
-      "file": "content/posts/seaside-notes.md"
+      "readingTime": "3 min read",
+      "file": "content/posts/quiet-evening.md"
     },
     {
       "slug": "long-term-rhythm",
-      "title": "长期主义不是慢，而是有节奏",
-      "summary": "一些关于复利、选择、职业路径和自我维护的阶段性想法。",
-      "channel": "长期主义",
-      "tags": ["长期主义", "职业", "节奏"],
+      "title": "The Long Game Is Not About Moving Slowly",
+      "summary": "Some thoughts on compounding, career choices, personal systems, and sustainable momentum.",
+      "channel": "Long Game",
+      "tags": ["long game", "career", "rhythm"],
       "date": "2026-04-02",
-      "readingTime": "6 分钟",
+      "readingTime": "6 min read",
       "file": "content/posts/long-term-rhythm.md"
     },
     {
       "slug": "travel-fragments",
-      "title": "旅行碎片：把陌生地方装进口袋",
-      "summary": "不是攻略，只是一些路上的片段、光线和当时冒出来的问题。",
-      "channel": "旅行碎片",
-      "tags": ["旅行", "记录", "灵感"],
+      "title": "Travel Fragments: Small Things I Bring Back",
+      "summary": "Not a guide, just a set of small moments, light, textures, and questions collected along the way.",
+      "channel": "Travel Fragments",
+      "tags": ["travel", "notes", "inspiration"],
       "date": "2026-03-16",
-      "readingTime": "4 分钟",
+      "readingTime": "4 min read",
       "file": "content/posts/travel-fragments.md"
     }
   ]

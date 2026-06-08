@@ -1,18 +1,18 @@
-# 长期主义不是慢，而是有节奏
+# The Long Game Is Not About Moving Slowly
 
-我以前以为长期主义意味着一直坚持、一直投入、一直向前。后来发现，真正难的不是“长期”，而是找到可以持续的节奏。
+I used to think long-term thinking meant constant persistence: always pushing, always investing, always moving forward. Now I think the harder part is finding a rhythm that can actually last.
 
-## 节奏比强度重要
+## Rhythm matters more than intensity
 
-如果一件事只能靠情绪高涨推进，它大概率很难持续。真正稳定的事情，需要被放进日常系统里。
+If something only moves when motivation is high, it probably will not last. Sustainable work needs to become part of a system.
 
-- 降低开始成本。
-- 建立可见反馈。
-- 允许阶段性调整。
-- 给自己留恢复的空间。
+- Lower the cost of starting.
+- Create visible feedback.
+- Allow the plan to change.
+- Leave space for recovery.
 
-## 放到职业里
+## In work and career
 
-职业发展也是这样。不是每一步都要最大化收益，而是要不断靠近自己更擅长、更相信、也更愿意长期投入的方向。
+Career development is similar. Not every step needs to maximise short-term gain. The real work is getting closer to the kinds of problems, people, and environments you can keep caring about.
 
-这也是我想继续做产品的原因：它需要结构，也需要同理心；需要解决眼前的问题，也需要相信复利。
+That is also why I still like product work. It asks for structure and empathy at the same time. It deals with the next sprint, but it also rewards compounding judgement.

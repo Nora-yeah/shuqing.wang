@@ -19,29 +19,29 @@ if (notesPage) {
   const readerContent = document.querySelector("#reader-content");
   const closeReader = document.querySelector(".reader-close");
   let posts = [];
-  let activeFilter = "全部";
+  let activeFilter = "All";
   let query = "";
 
   const imageMap = {
-    "城市漫游": "assets/images/note-shanghai-walk.png",
-    "阅读笔记": "assets/images/note-reading-desk.png",
-    "产品之外": "assets/images/note-seaside.png",
-    "长期主义": "assets/images/note-reading-desk.png",
-    "旅行碎片": "assets/images/note-seaside.png"
+    "London Walks": "assets/images/note-shanghai-walk.png",
+    "Reading Notes": "assets/images/note-reading-desk.png",
+    "Beyond Product": "assets/images/note-seaside.png",
+    "Long Game": "assets/images/note-reading-desk.png",
+    "Travel Fragments": "assets/images/note-seaside.png"
   };
 
   const renderPosts = () => {
     const normalized = query.trim().toLowerCase();
     const filtered = posts.filter((post) => {
-      const matchFilter = activeFilter === "全部" || post.channel === activeFilter;
+      const matchFilter = activeFilter === "All" || post.channel === activeFilter;
       const haystack = `${post.title} ${post.summary} ${post.channel} ${post.tags.join(" ")}`.toLowerCase();
       return matchFilter && (!normalized || haystack.includes(normalized));
     });
 
-    notesCount.textContent = `${filtered.length} 篇内容 · Markdown 驱动`;
+    notesCount.textContent = `${filtered.length} notes · Markdown-powered`;
     notesList.innerHTML = filtered.map((post) => `
       <article class="note-list-card">
-        <img src="${imageMap[post.channel] || imageMap["产品之外"]}" alt="${post.title} 配图">
+        <img src="${imageMap[post.channel] || imageMap["Beyond Product"]}" alt="${post.title} thumbnail">
         <div>
           <div class="note-meta">
             <span>${post.date}</span>
@@ -50,7 +50,7 @@ if (notesPage) {
           </div>
           <h3>${post.title}</h3>
           <p>${post.summary}</p>
-          <button type="button" data-slug="${post.slug}">阅读全文 <i class="ri-arrow-right-line" aria-hidden="true"></i></button>
+          <button type="button" data-slug="${post.slug}">Read article <i class="ri-arrow-right-line" aria-hidden="true"></i></button>
         </div>
       </article>
     `).join("");
@@ -137,7 +137,7 @@ if (notesPage) {
       reader.hidden = false;
       reader.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (error) {
-      readerContent.innerHTML = `<p>这篇文章暂时无法读取，请检查 ${post.file} 是否存在。</p>`;
+      readerContent.innerHTML = `<p>This article could not be loaded. Please check that ${post.file} exists.</p>`;
       reader.hidden = false;
     }
   };
@@ -167,6 +167,6 @@ if (notesPage) {
       renderPosts();
     })
     .catch(() => {
-      notesCount.textContent = "内容读取失败，请检查 content/posts.json。";
+      notesCount.textContent = "Could not load notes. Please check content/posts.json.";
     });
 }

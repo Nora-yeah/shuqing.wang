@@ -1,25 +1,25 @@
 # shuqing.wang
 
-王舒晴个人网站静态版。
+Static personal website for Shuqing Wang.
 
-## 本地预览
+## Local Preview
 
-在项目目录运行：
+Run this from the project directory:
 
 ```bash
 python3 -m http.server 4173
 ```
 
-然后打开：
+Then open:
 
 ```text
 http://localhost:4173
 ```
 
-## 更新生活笔记
+## Updating Notes
 
-1. 在 `content/posts/` 新建一篇 `.md` 文件。
-2. 在 `content/posts.json` 里新增这篇文章的标题、摘要、频道、日期和文件路径。
-3. 刷新 `notes.html`，文章会出现在对应频道里。
+1. Add a new `.md` file under `content/posts/`.
+2. Register the post in `content/posts.json` with title, summary, channel, date, reading time, and file path.
+3. Refresh `notes.html`; the post will appear in the right channel.
 
-目前支持的频道包括：`城市漫游`、`阅读笔记`、`产品之外`、`长期主义`、`旅行碎片`。
+Current channels: `London Walks`, `Reading Notes`, `Beyond Product`, `Long Game`, `Travel Fragments`.
